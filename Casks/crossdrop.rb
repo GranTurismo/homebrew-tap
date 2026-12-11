@@ -1,9 +1,9 @@
 cask "crossdrop" do
   arch arm: "apple-silicon", intel: "intel"
 
-  version "0.14.1"
-  sha256 arm:   "1e45fc6d0261aed87ea93fd40dc2455cf6c8eb679e7baa1891f4dae5a1a99a78",
-         intel: "c2f2d85bf05c4502d5bb7a96647fb8138a3bd60a9a87d39644050363ce831545"
+  version "0.14.2"
+  sha256 arm:   "e92f6f7a6ea11ac27d6c63cbe4909cc70a41c7ad0c5fe1e96ca040ba439fe8a1",
+         intel: "cdbdd98dd405a784028883367aee4d1cb823a452820b90896bbe1c38f98c3180"
 
   url "https://github.com/GranTurismo/crossdrop/releases/download/v#{version}/CrossDrop-#{version}-macos-#{arch}.dmg",
       verified: "github.com/GranTurismo/crossdrop/"
